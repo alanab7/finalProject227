@@ -3,48 +3,60 @@ using UnityEngine.InputSystem;
 
 public class MoveBall : MonoBehaviour
 {
-    public float accel = 1;
-    public float maxSpeed = 10;
-    public float speed = 0;
-    public Transform roller;
-    Vector3 lastPos;
+    public float speed = 5f;
+
+    private Rigidbody rb;
+    private float horizontal = 0;
+    private float vertical = 0;
 
     void Start()
     {
-        if (roller == null)
-        {
-            roller = transform;
-        }
-
-        lastPos = roller.position;
+        rb = GetComponent<Rigidbody>();
     }
 
     void Update()
     {
-        if (Keyboard.current.upArrowKey.isPressed)
+        horizontal = 0;
+        vertical = 0;
+
+        if (Keyboard.current == null)
+            return;
+
+        // Move left
+        if (Keyboard.current.aKey.isPressed ||
+            Keyboard.current.leftArrowKey.isPressed)
         {
-            speed += accel * Time.deltaTime;
-            speed = Mathf.Min(maxSpeed, speed);
+            horizontal = -1;
         }
 
-        if (Keyboard.current.downArrowKey.isPressed)
+        // Move right
+        if (Keyboard.current.dKey.isPressed ||
+            Keyboard.current.rightArrowKey.isPressed)
         {
-            speed -= accel * Time.deltaTime;
-            speed = Mathf.Max(-maxSpeed, speed);
+            horizontal = 1;
         }
 
-        transform.Translate(0, 0, speed * Time.deltaTime);
-
-        Vector3 travel = roller.position - lastPos;
-        float distance = travel.magnitude;
-
-        if (speed < 0)
+        // Move forward
+        if (Keyboard.current.wKey.isPressed ||
+            Keyboard.current.upArrowKey.isPressed)
         {
-            distance *= -1;
+            vertical = 1;
         }
 
-        roller.Rotate(0, -distance * 360 / Mathf.PI, 0);
+        // Move backward
+        if (Keyboard.current.sKey.isPressed ||
+            Keyboard.current.downArrowKey.isPressed)
+        {
+            vertical = -1;
+        }
+    }
 
-        lastPos = roller.position;
+    void FixedUpdate()
+    {
+        rb.linearVelocity = new Vector3(
+            -vertical * speed,
+            rb.linearVelocity.y,
+            horizontal * speed
+        );
     }
 }

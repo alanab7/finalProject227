@@ -166,6 +166,7 @@ GameObject:
   - component: {fileID: 140548923}
   - component: {fileID: 140548922}
   - component: {fileID: 140548926}
+  - component: {fileID: 140548927}
   m_Layer: 0
   m_Name: RollerBall
   m_TagString: Untagged
@@ -260,7 +261,7 @@ Transform:
   m_GameObject: {fileID: 140548921}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 5.5, y: 2.3, z: -0.15}
+  m_LocalPosition: {x: 20.3, y: 2.3, z: -0.15}
   m_LocalScale: {x: 3, y: 3, z: 3}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -278,10 +279,34 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 91289aa42595e4f4c9091e0c20d17dab, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MoveBall
-  accel: 1
-  maxSpeed: 10
-  speed: 0
-  roller: {fileID: 140548925}
+  speed: 5
+--- !u!54 &140548927
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 140548921}
+  serializedVersion: 5
+  m_Mass: 1
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 1
+  m_IsKinematic: 0
+  m_Interpolate: 0
+  m_Constraints: 0
+  m_CollisionDetection: 0
 --- !u!1 &262546646
 GameObject:
   m_ObjectHideFlags: 0
@@ -482,13 +507,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 330585543}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 1, z: -10}
+  m_LocalRotation: {x: 0.5, y: 0, z: 0, w: 0.8660254}
+  m_LocalPosition: {x: 0, y: 15, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 60, y: 0, z: 0}
 --- !u!114 &330585547
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -545,7 +570,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 66e8dfb9778f0164d96b707e5ae5df86, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LookAtBall
-  ball: {fileID: 0}
+  ball: {fileID: 140548925}
+  height: 10
+  distance: 6
+  angle: 40
+  direction: 270
 --- !u!1 &410087039
 GameObject:
   m_ObjectHideFlags: 0
