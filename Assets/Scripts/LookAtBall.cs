@@ -4,7 +4,7 @@ public class LookAtBall : MonoBehaviour
 {
     public Transform ball;
 
-    public float height = 15f;
+    public float height = 20f;
     public float distance = 10f;
     public float angle = 60f;
     public float direction = 90f;

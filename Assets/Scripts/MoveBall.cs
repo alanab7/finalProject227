@@ -34,6 +34,8 @@ public class MoveBall : MonoBehaviour
         {
             horizontal = 1f;
         }
+
+        
     }
 
     void FixedUpdate()
