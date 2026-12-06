@@ -18,7 +18,7 @@ public class ObstacleFall : MonoBehaviour
             if (obstacleToDrop != null)
             {
                 hasTriggered = true;
-                obstacleToDrop.isKinematic = false; // Turns on gravity so it falls
+                obstacleToDrop.isKinematic = false; 
             }
         }
     }
