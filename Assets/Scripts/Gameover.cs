@@ -19,7 +19,6 @@ public class Gameover : MonoBehaviour
         if (isGameOver || player == null)
             return;
 
-        // Check if the player has fallen below the track
         if (player.position.y < fallThreshold)
         {
             TriggerGameOver();
@@ -32,14 +31,12 @@ public class Gameover : MonoBehaviour
 
         if (gameOverPanel != null)
         {
-            gameOverPanel.SetActive(true); // Show the Game Over UI
+            gameOverPanel.SetActive(true); 
         }
     }
 
-    // Connect this function to your "Try Again" button
     public void RestartGame()
     {
-        // Reloads the currently active scene from the beginning
         SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
     }
 }
