@@ -5,6 +5,7 @@ public class Gameover : MonoBehaviour
 {
     
     public Transform player;
+    public GameObject ball;
 
     
     public GameObject gameOverPanel;
@@ -32,6 +33,7 @@ public class Gameover : MonoBehaviour
         if (gameOverPanel != null)
         {
             gameOverPanel.SetActive(true); 
+            ball.SetActive(false);
         }
     }
 
