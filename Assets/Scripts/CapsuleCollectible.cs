@@ -4,7 +4,7 @@ public class CapsuleCollectible : MonoBehaviour
 {
    
     public int points = 10;
-    public float spinSpeed = 120f;
+    public float spinSpeed = 180f;
 
     public static int totalScore = 0;   // shared by all gems
 
