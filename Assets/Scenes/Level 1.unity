@@ -3617,7 +3617,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Gameover
   player: {fileID: 140548925}
   ball: {fileID: 140548921}
-  falling: {fileID: 8300000, guid: 6c7855f23fe7ced41a17097164092d95, type: 3}
+  falling: {fileID: 8300000, guid: 571f9c9937777f44eab6d93fd880e5bd, type: 3}
   gameOverPanel: {fileID: 39310930}
   fallThreshold: -5
 --- !u!82 &1226766482
