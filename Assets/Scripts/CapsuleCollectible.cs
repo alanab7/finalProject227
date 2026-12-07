@@ -6,7 +6,10 @@ public class CapsuleCollectible : MonoBehaviour
     public int points = 10;
     public float spinSpeed = 180f;
 
-    public static int totalScore = 0;   
+    public static int totalScore = 0;  
+    public Transform gem;
+
+    public  AudioClip chaching;
 
     void Update()
     {
@@ -19,6 +22,7 @@ public class CapsuleCollectible : MonoBehaviour
         {
             totalScore += points;
             Debug.Log("Score: " + totalScore);
+            AudioSource.PlayClipAtPoint(chaching, Camera.main.transform.position);
             Destroy(gameObject);
         }
     }

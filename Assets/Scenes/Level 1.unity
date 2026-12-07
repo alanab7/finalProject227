@@ -586,6 +586,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MoveBall
   forwardSpeed: 12
   steerSpeed: 15
+  ballRadius: 0.5
 --- !u!54 &140548927
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -2466,6 +2467,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CapsuleCollectible
   points: 10
   spinSpeed: 120
+  gem: {fileID: 660969521}
+  chaching: {fileID: 8300000, guid: c8a41aefd4ef9f54d9a5fb7adfe98d18, type: 3}
 --- !u!136 &660969523
 CapsuleCollider:
   m_ObjectHideFlags: 0
@@ -2746,6 +2749,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CapsuleCollectible
   points: 10
   spinSpeed: 120
+  gem: {fileID: 707656385}
+  chaching: {fileID: 8300000, guid: c8a41aefd4ef9f54d9a5fb7adfe98d18, type: 3}
 --- !u!136 &707656387
 CapsuleCollider:
   m_ObjectHideFlags: 0
@@ -3081,7 +3086,7 @@ AudioSource:
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 8300000, guid: 1962c885ba3575c4e9bd09c6a11f143b, type: 3}
   m_PlayOnAwake: 1
-  m_Volume: 1
+  m_Volume: 0.5
   m_Pitch: 1
   Loop: 1
   Mute: 0
@@ -3520,6 +3525,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CapsuleCollectible
   points: 10
   spinSpeed: 120
+  gem: {fileID: 1007135266}
+  chaching: {fileID: 8300000, guid: c8a41aefd4ef9f54d9a5fb7adfe98d18, type: 3}
 --- !u!136 &1007135268
 CapsuleCollider:
   m_ObjectHideFlags: 0
@@ -3649,6 +3656,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CapsuleCollectible
   points: 10
   spinSpeed: 120
+  gem: {fileID: 1086561189}
+  chaching: {fileID: 8300000, guid: c8a41aefd4ef9f54d9a5fb7adfe98d18, type: 3}
 --- !u!136 &1086561191
 CapsuleCollider:
   m_ObjectHideFlags: 0
@@ -3778,6 +3787,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CapsuleCollectible
   points: 10
   spinSpeed: 120
+  gem: {fileID: 1186911108}
+  chaching: {fileID: 8300000, guid: c8a41aefd4ef9f54d9a5fb7adfe98d18, type: 3}
 --- !u!136 &1186911110
 CapsuleCollider:
   m_ObjectHideFlags: 0
@@ -4279,6 +4290,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CapsuleCollectible
   points: 10
   spinSpeed: 120
+  gem: {fileID: 1266261028}
+  chaching: {fileID: 8300000, guid: c8a41aefd4ef9f54d9a5fb7adfe98d18, type: 3}
 --- !u!136 &1266261030
 CapsuleCollider:
   m_ObjectHideFlags: 0
@@ -4763,6 +4776,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CapsuleCollectible
   points: 10
   spinSpeed: 120
+  gem: {fileID: 1374675244}
+  chaching: {fileID: 8300000, guid: c8a41aefd4ef9f54d9a5fb7adfe98d18, type: 3}
 --- !u!136 &1374675246
 CapsuleCollider:
   m_ObjectHideFlags: 0
@@ -4892,6 +4907,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CapsuleCollectible
   points: 10
   spinSpeed: 120
+  gem: {fileID: 1384651320}
+  chaching: {fileID: 8300000, guid: c8a41aefd4ef9f54d9a5fb7adfe98d18, type: 3}
 --- !u!136 &1384651322
 CapsuleCollider:
   m_ObjectHideFlags: 0
@@ -5259,6 +5276,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CapsuleCollectible
   points: 10
   spinSpeed: 120
+  gem: {fileID: 1453778169}
+  chaching: {fileID: 8300000, guid: c8a41aefd4ef9f54d9a5fb7adfe98d18, type: 3}
 --- !u!136 &1453778171
 CapsuleCollider:
   m_ObjectHideFlags: 0
@@ -6481,6 +6500,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CapsuleCollectible
   points: 10
   spinSpeed: 120
+  gem: {fileID: 1598325557}
+  chaching: {fileID: 8300000, guid: c8a41aefd4ef9f54d9a5fb7adfe98d18, type: 3}
 --- !u!136 &1598325559
 CapsuleCollider:
   m_ObjectHideFlags: 0
@@ -8141,6 +8162,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CapsuleCollectible
   points: 10
   spinSpeed: 120
+  gem: {fileID: 1994440630}
+  chaching: {fileID: 8300000, guid: c8a41aefd4ef9f54d9a5fb7adfe98d18, type: 3}
 --- !u!136 &1994440627
 CapsuleCollider:
   m_ObjectHideFlags: 0
