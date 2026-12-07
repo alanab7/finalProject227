@@ -26,7 +26,7 @@ RenderSettings:
   m_AmbientIntensity: 5.47
   m_AmbientMode: 3
   m_SubtractiveShadowColor: {r: 0.54250616, g: 0.9245283, b: 0.902963, a: 1}
-  m_SkyboxMaterial: {fileID: 2100000, guid: f31b42ceb84d7fb4caf732345e0ae732, type: 2}
+  m_SkyboxMaterial: {fileID: 2100000, guid: 86586218be89b53479c4ad442be75b36, type: 2}
   m_HaloStrength: 0.5
   m_FlareStrength: 1
   m_FlareFadeSpeed: 3
