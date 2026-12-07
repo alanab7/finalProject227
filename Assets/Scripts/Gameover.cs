@@ -6,9 +6,11 @@ public class Gameover : MonoBehaviour
     
     public Transform player;
     public GameObject ball;
+    public AudioClip falling;
 
     
     public GameObject gameOverPanel;
+    private AudioSource audioSource;
 
     
     public float fallThreshold = -5f;
@@ -22,6 +24,8 @@ public class Gameover : MonoBehaviour
 
         if (player.position.y < fallThreshold)
         {
+            audioSource = GetComponent<AudioSource>();
+            audioSource.PlayOneShot(falling);
             TriggerGameOver();
         }
     }
@@ -42,3 +46,4 @@ public class Gameover : MonoBehaviour
         SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
     }
 }
+

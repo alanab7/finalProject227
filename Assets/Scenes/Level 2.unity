@@ -3355,7 +3355,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0.7071068, y: 0, z: 0, w: 0.7071068}
   m_LocalPosition: {x: 0, y: 3.06, z: -5.99}
-  m_LocalScale: {x: 2.1193237, y: 7.1333933, z: 1.0116}
+  m_LocalScale: {x: 2.1193237, y: 12, z: 1.0116}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 528548599}
@@ -3374,6 +3374,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: '::'
   spinner: {fileID: 847100768}
   rotateSpeed: 100
+  gameover: {fileID: 1226766481}
 --- !u!136 &847100770
 CapsuleCollider:
   m_ObjectHideFlags: 0
@@ -4177,6 +4178,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Gameover
   player: {fileID: 140548925}
+  ball: {fileID: 140548921}
   gameOverPanel: {fileID: 39310930}
   fallThreshold: -5
 --- !u!1 &1243796810
@@ -6309,7 +6311,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0.7071068, y: 0, z: 0, w: 0.7071068}
   m_LocalPosition: {x: 0, y: 3.06, z: -5.99}
-  m_LocalScale: {x: 2.1193237, y: 7.1333933, z: 1.0116}
+  m_LocalScale: {x: 2.1193237, y: 12, z: 1.0116}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1879579240}
@@ -6328,6 +6330,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: '::'
   spinner: {fileID: 1749906262}
   rotateSpeed: 100
+  gameover: {fileID: 1226766481}
 --- !u!136 &1749906264
 CapsuleCollider:
   m_ObjectHideFlags: 0
@@ -7289,7 +7292,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0.7071068, y: 0, z: 0, w: 0.7071068}
   m_LocalPosition: {x: 0, y: 3.06, z: -5.99}
-  m_LocalScale: {x: 2.1193237, y: 7.1333933, z: 1.0116}
+  m_LocalScale: {x: 2.1193237, y: 12, z: 1.0116}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1942843914}
@@ -7308,6 +7311,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: '::'
   spinner: {fileID: 1975570914}
   rotateSpeed: 100
+  gameover: {fileID: 1226766481}
 --- !u!136 &1975570916
 CapsuleCollider:
   m_ObjectHideFlags: 0
