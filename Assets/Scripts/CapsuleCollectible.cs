@@ -6,11 +6,10 @@ public class CapsuleCollectible : MonoBehaviour
     public int points = 10;
     public float spinSpeed = 180f;
 
-    public static int totalScore = 0;   // shared by all gems
+    public static int totalScore = 0;   
 
     void Update()
     {
-        // idle spin so it looks alive
         transform.Rotate(0f, spinSpeed * Time.deltaTime, 0f, Space.World);
     }
 

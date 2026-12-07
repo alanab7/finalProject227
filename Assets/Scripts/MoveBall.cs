@@ -5,6 +5,7 @@ public class MoveBall : MonoBehaviour
 {
     public float forwardSpeed = 12f;
     public float steerSpeed = 10f;
+    public float ballRadius = 0.5f;
 
     private Rigidbody rb;
     private float horizontal = 0f;
@@ -40,17 +41,16 @@ public class MoveBall : MonoBehaviour
 
     void FixedUpdate()
     {
-        // Keep a steady forward roll along -X while letting the player steer on Z
         Vector3 targetVelocity = new Vector3(
             -forwardSpeed,
             rb.linearVelocity.y,
             horizontal * steerSpeed
         );
 
-        // Apply velocity change smoothly without overriding vertical bounce forces
         Vector3 velocityChange = targetVelocity - rb.linearVelocity;
-        velocityChange.y = 0f; // Leave vertical physics (gravity & bounce plates) untouched
+        velocityChange.y = 0f; 
 
         rb.AddForce(velocityChange, ForceMode.VelocityChange);
+
     }
 }

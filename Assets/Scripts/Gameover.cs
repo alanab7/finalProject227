@@ -36,14 +36,12 @@ public class Gameover : MonoBehaviour
             gameOverPanel.SetActive(true); 
             ball.SetActive(false);
         }
-        // pause game
         Time.timeScale = 0f;
     }
 
     public void RestartGame()
     {
-        // resume game before restarting
-        Time.timeScale = 1f;
+        Time.timeScale = 3f;
         SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
     }
 }

@@ -12,15 +12,16 @@ public class ObstacleFall : MonoBehaviour
 
     private void OnTriggerEnter(Collider other)
     {
-        // Trigger only once when the Player enters the field
         if (!hasTriggered && other.CompareTag("Player"))
         {
             if (obstacleToDrop != null)
             {
                 hasTriggered = true;
                 obstacleToDrop.isKinematic = false; 
+                obstacleToDrop.AddForce(Vector3.down * extraFallSpeed, ForceMode.Impulse);
             }
         }
     }
+
 
 }
