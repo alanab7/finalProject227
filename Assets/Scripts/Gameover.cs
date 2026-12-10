@@ -42,6 +42,7 @@ public class Gameover : MonoBehaviour
     public void RestartGame()
     {
         Time.timeScale = 1f;
+        CapsuleCollectible.totalScore = 0;
         SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
     }
 }
